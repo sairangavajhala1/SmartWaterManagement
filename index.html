@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AquaShield | Water Network Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div><p class="eyebrow">DAA 3D PROTOTYPE</p><h1>AquaShield</h1></div>
+    <p class="header-note">Click an underground pipeline to simulate damage and analyse its impact.</p>
+  </header>
+  <main>
+    <section id="scene-wrap" aria-label="Interactive three-dimensional water city model">
+      <div class="legend"><span><i class="blue"></i>Normal</span><span><i class="yellow"></i>Leak</span><span><i class="red"></i>Failed</span></div>
+      <div class="controls">
+        <p><strong>1. Select a tool</strong></p>
+        <div class="tool-row">
+          <button class="tool active" data-mode="leak">Create hole</button>
+          <button class="tool" data-mode="cut">Cut pipe</button>
+          <button class="tool" data-mode="fail">Complete failure</button>
+        </div>
+        <p><strong>2. Click a pipe</strong> in the city. Drag to rotate and scroll to zoom.</p>
+        <button id="reset" class="reset">Reset city</button>
+      </div>
+      <div id="tooltip" class="tooltip">Select a tool, then click a pipe.</div>
+    </section>
+    <aside>
+      <section class="panel overview">
+        <p class="eyebrow">LIVE ANALYSIS</p>
+        <h2 id="status-title">Normal network</h2>
+        <p id="status-text">No pipeline damage has been introduced.</p>
+      </section>
+      <section class="panel">
+        <h3>Failure impact</h3>
+        <table><tbody id="impact-table"></tbody></table>
+      </section>
+      <section class="panel">
+        <h3>Network algorithms</h3>
+        <table><tbody id="algorithm-table"></tbody></table>
+      </section>
+      <section class="panel">
+        <h3>Repair optimization</h3>
+        <table><tbody id="repair-table"></tbody></table>
+      </section>
+    </aside>
+  </main>
+  <footer>Simulation values are synthetic for academic demonstration. The city is a simplified capacity-based graph, not a hydraulic engineering model.</footer>
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/OrbitControls.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

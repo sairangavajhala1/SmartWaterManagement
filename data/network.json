@@ -1,0 +1,23 @@
+{
+  "dataset": "synthetic_academic_demo",
+  "units": {"capacity": "illustrative units/day", "demand": "illustrative units/day", "length": "illustrative km", "population": "illustrative people"},
+  "source": "Reservoir",
+  "nodes": [
+    {"id":"Reservoir","demand":0,"population":0},
+    {"id":"Junction-1","demand":0,"population":0},
+    {"id":"Junction-2","demand":0,"population":0},
+    {"id":"Hospital","demand":30,"population":2500},
+    {"id":"Residential Zone","demand":45,"population":12000},
+    {"id":"Industrial Zone","demand":40,"population":3000}
+  ],
+  "pipes": [
+    {"id":"P1","from":"Reservoir","to":"Junction-1","length_km":3,"capacity":100,"repair_hours":2,"repair_cost":8,"benefit_score":0,"criticality":0},
+    {"id":"P2","from":"Reservoir","to":"Junction-2","length_km":4,"capacity":80,"repair_hours":2,"repair_cost":7,"benefit_score":0,"criticality":0},
+    {"id":"P3","from":"Junction-1","to":"Hospital","length_km":2,"capacity":40,"repair_hours":4,"repair_cost":12,"benefit_score":70,"criticality":9},
+    {"id":"P4","from":"Junction-1","to":"Residential Zone","length_km":3,"capacity":50,"repair_hours":2,"repair_cost":6,"benefit_score":22,"criticality":3},
+    {"id":"P5","from":"Junction-2","to":"Hospital","length_km":3,"capacity":35,"repair_hours":3,"repair_cost":10,"benefit_score":50,"criticality":7},
+    {"id":"P6","from":"Junction-2","to":"Industrial Zone","length_km":4,"capacity":45,"repair_hours":3,"repair_cost":9,"benefit_score":40,"criticality":5},
+    {"id":"P7","from":"Junction-2","to":"Residential Zone","length_km":2,"capacity":30,"repair_hours":2,"repair_cost":6,"benefit_score":20,"criticality":3},
+    {"id":"P8","from":"Junction-1","to":"Junction-2","length_km":2,"capacity":20,"repair_hours":2,"repair_cost":5,"benefit_score":0,"criticality":0}
+  ]
+}
